@@ -1,8 +1,18 @@
-## Problem Statement
+## Problem Statement  
 
-## Proposed Solution
+Law enforcement are known to operate devices which are capable of simulating a legitimate cell network. These devices will override the connection between a user’s cellphone and their carrier network. The data which can be gained from this type of attack ranges from scraping of IMSI numbers, gathering of serial numbers, identifying persons of interest, and intercepting their network traffic including web requests, SMS messages, and phone calls. There is little reliable information on how often these types of devices are employed by law enforcement agencies, where they are employed, or how the data they collect is used. The laws surrounding the use of Cell Site Simulators (CSSs) and IMSI catchers have also been repeatedly ignored or violated by law enforcement agencies in the past. Further, it is impossible for the victim in the attack to detect whether they are being targeted by a CSS or IMSI catcher. This lack of transparency and consent creates a surveillance risk, enabling tracking, profiling, and interception of communications without legal oversight or user awareness.
+
+## Proposed Solution  
+As of right now there are a few solutions to the issue. For some time, there have been various tools and applications available for rooted Android phones, which can detect when the device is connected to a Cell-Site simulator rather than a legitimate network. The reliability of these tools is commonly called into question however, and as such are not considered to be appropriate for critical circumstances. Coupled with the relative difficulty of creating or obtaining a rooted Android phone and the inherent risks associated with using a rooted Android phone as a primary device, these types of tools have largely fallen out of favor.
+
+A recent project, the Rayhunter, aims to solve this problem by offering a solution which promises to be simpler and more reliable. Rayhunter is an open source project which has created custom firmware to run on several low-cost standalone 4G hotspot models. The device works by analyzing the control traffic passing through the hotspot and the Cellular tower, essentially posing as any other cellular device which may be targeted by a Cell Site Simulator. The device will log suspicious events which are commonly associated with CSS attacks such as suspicious IMSI requests and attempted connection downgrades to less-secure standards such as 2G. Should a suspicious event be logged, the Rayhunter will alert the user - allowing them to take further action to protect themselves. 
+
+In our Capstone project, we aim to test the Rayhunter to determine its efficacy and ability to deliver on its claims of reliability and ease of use. Through this we will also gather data on how frequently CSSs are deployed in the Burlington area, and in which kinds of contexts (if any). We also hope to analyze further how CSSs and IMSI catchers truly function to develop an understanding of the security vulnerabilities present in current cellular protocols which make this attack possible. Ultimately we will develop recommendations for vulnerability and risk mitigation. 
 
 ## Scope
+* Research and document what CSS and IMSI catchers are, their technical operation (how they mimic cell sites, force connections, extract data), the types of data they can collect, and the technologies they impact.
+* Use the Rayhunter device to probe the Burlington are for potential CSS usage by law enforcement.
+* Analyze our findings and discover existing security vulnerabilities in cellular protocols
 
 ## References
-Cell-Site Simulators / IMSI Catchers. (2023, March 29). Sls.eff.org; Electronic Frontier Foundation. https://sls.eff.org/technologies/cell-site-simulators-imsi-catchers
+Our sources used are available [here](https://docs.google.com/document/d/133YfkDujfl0B5X3WoOal8xAGXb279s2OsiUeAXwai5I/edit?usp=sharing).
