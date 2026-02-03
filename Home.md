@@ -1,7 +1,8 @@
 # Champlain College Capstone Wiki
-Charlotte Croce & Rose Davis
+By: Charlotte Croce & Rose Davis
 
 ## Proposals
 - [[Cell‐Site Simulators|Proposal-‐-Cell‐Site Simulators]]
+- [[AI Prompt Injection|Proposal---AI Prompt Injection]]
 
 ## Literature Review
