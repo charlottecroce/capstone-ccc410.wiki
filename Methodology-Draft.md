@@ -14,7 +14,7 @@ For our initial investigation we will purchase a compatible hotspot and install 
 Before beginning our testing we will need to install the Rayhunter firmware on the Orbic Hotspot and identify potential locations where we may test the device. 
 
 **Testing** \
-We intend to take the device to protests, political gatherings, and areas nearby selected government and law enforcement buildings. We assume that Cell-Site Simulators may potentially be deployed in these types of environments, allowing the Rayhunter to detect them.
+We intend to take the device to protests, political gatherings, and areas nearby selected government and law enforcement buildings. We assume that Cell-Site Simulators may potentially be deployed in these types of environments, allowing the Rayhunter to detect them. The Rayhunter project comes with a web interface that we will configure to display and analyze our findings.
 
 **Post Test** \
 After gathering information on CSS usage in the local area, we will develop our own lightweight CSS on an SDR to further test functionality of both CSS and the Rayhunter.
