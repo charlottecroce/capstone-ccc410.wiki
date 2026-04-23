@@ -4,6 +4,13 @@ In the upcoming semester we will begin conducting a detailed legal study of the 
 
 # Rayhunter Firmware Install and Usage
 
+We first downloaded Rayhunter from the Github release page: https://github.com/EFForg/rayhunter/releases. In our case, we installed v0.10.2. We connected to the Rayhunter to the computer via USB, then copied the installation archive into the Rayhunter and ran the install script. Once installed and our computer connected to the hotspot network via usb tethering, we can log into admin interface on 192.168.1.1. The default password is in the 5GHz menu on device. To secure the devices, we made the following configurations:
+1. Changed default SSIDs
+2. Changed default passwords
+3. Created WLAN MAC Filtering- whitelisted phones we used for access
+4. Max users allowed on network set to 2
+5. Enable 5GHz by default, as 5GHz works better when there’s interference
+
 # GSM ISMI Capture
 To build the IMSI catcher we followed a combination of three different guides to build our own GSM traffic listener. The process of listening in on existing GSM traffic follow three basic main steps. First, local cellular network signals must be scanned to find a GSM base station with a strong enough signal to listen in on. Once this is complete, another tool can be used to capture the raw GSM traffic packets passing to and from the base station. In the final step of the process, the data is interpreted by a program like Wireshark to make the data readable to humans. 
 
